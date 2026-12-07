@@ -1,0 +1,8 @@
+만든 폴더로 가서
+
+git init
+git remote add origin [깃허브레포주소]
+git add .
+git commit -m "test" -> 계정 입력하라고 나오면
+git config --global user.email "깃허브 가입한 메일"
+git push --set-upstream origin master
