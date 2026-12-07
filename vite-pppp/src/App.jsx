@@ -5,6 +5,9 @@ export default function App() {
     <main>
       <p>sdfsdf</p>
       <Counter />
+      <Counter />
+      <Counter />
+      <Counter />
     </main>
   )
 }
